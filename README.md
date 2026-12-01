@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&height=70&lines=Hey%2C+I'm+Andrew+%F0%9F%91%8B;AI+%26+Full+Stack+Software+Engineer;AI+Agent+Builder;Shipping+AI+products+from+infra+to+UI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&height=70&lines=Hey%2C+I'm+Andrew+%F0%9F%91%8B;AI+%26+Software+Engineer;AI+Agent+Builder;Shipping+AI+products+from+infra+to+UI" alt="Typing SVG" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2000&pause=800&color=888888&center=true&vCenter=true&width=600&height=40&lines=LLMs+%C2%B7+AI+Agents+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Go+%C2%B7+Rust" alt="Stack SVG" />
 
